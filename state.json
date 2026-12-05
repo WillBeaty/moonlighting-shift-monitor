@@ -42,11 +42,6 @@
      "name": "Riven APP Day Admit 1",
      "start": "2026-12-20T07:00:00"
     },
-    "1880618077": {
-     "open": 0,
-     "name": "Morgan Cross Cover",
-     "start": "2026-12-05T16:30:00"
-    },
     "1893134159": {
      "open": 0,
      "name": "Night 2",
@@ -56,11 +51,6 @@
      "open": 0,
      "name": "Swing Admit",
      "start": "2026-12-28T17:00:00"
-    },
-    "1893139350": {
-     "open": 0,
-     "name": "Scoville 5",
-     "start": "2026-12-05T17:00:00"
     },
     "1880425041": {
      "open": 0,
@@ -127,11 +117,6 @@
      "name": "Night 2",
      "start": "2026-12-12T19:00:00"
     },
-    "1880618491": {
-     "open": 0,
-     "name": "Rogers Admitting",
-     "start": "2026-12-05T16:30:00"
-    },
     "1880426031": {
      "open": 0,
      "name": "Night 2",
@@ -182,16 +167,6 @@
      "name": "Riven APP Day Admit 1",
      "start": "2026-12-06T07:00:00"
     },
-    "1880383577": {
-     "open": 0,
-     "name": "Scoville Admit",
-     "start": "2026-12-05T17:00:00"
-    },
-    "1880619210": {
-     "open": 0,
-     "name": "Rogers Cross Cover",
-     "start": "2026-12-05T16:30:00"
-    },
     "1880426030": {
      "open": 0,
      "name": "Night 2",
@@ -206,16 +181,6 @@
      "open": 0,
      "name": "Scoville Admit",
      "start": "2026-12-12T17:00:00"
-    },
-    "1887803565": {
-     "open": 0,
-     "name": "Swing Admit",
-     "start": "2026-12-05T17:00:00"
-    },
-    "1880428115": {
-     "open": 0,
-     "name": "Scoville 3",
-     "start": "2026-12-05T17:00:00"
     }
    },
    "title": "Available Slot",
