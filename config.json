@@ -1,0 +1,9 @@
+{
+  "signup_urlids": [
+    "10C0E49A5AA29A7F5CF8-56127634-hospital"
+  ],
+  "ntfy_topic": "",
+  "ntfy_server": "https://ntfy.sh",
+  "mac_notification": true,
+  "only_if_name_contains": []
+}
